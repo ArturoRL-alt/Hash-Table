@@ -1,0 +1,35 @@
+# NetBeans IDE
+nbproject/private/
+nbproject/
+build/
+dist/
+nbbuild/
+.nb-gradle/
+
+# Compiled class files
+*.class
+*.jar
+*.war
+*.ear
+
+# Build output
+/target/
+/bin/
+
+# IDE files
+.idea/
+*.iml
+*.iws
+
+# System files
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Log files
+*.log
+logs/
+
+# Package Files
+*.zip
+*.tar.gz
